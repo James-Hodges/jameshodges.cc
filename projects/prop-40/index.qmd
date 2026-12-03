@@ -3,11 +3,11 @@ title: "Who Would Proposition 40 Actually Have Taxed?"
 subtitle: "A postmortem of California's billionaire tax"
 image: thumbnail.png
 resources:
-  - slides/**
+  - slides.html
 ---
 
 ::: {.project-links}
-<a class="btn btn-outline-primary" href="slides/"><i class="bi bi-easel"></i>Slides</a>
+<a class="btn btn-outline-primary" href="slides.html"><i class="bi bi-easel"></i>Slides</a>
 :::
 
 California's Proposition 40 (November 2026) would have levied a one-time 5% tax on the entire net worth of billionaires living in the state on January 1, 2026. It failed at the ballot. For my final project in Economics 353 (Economic Inequality) at Reed College, I asked who it would have taxed, how much it could have raised, and how fragile that revenue was to questions of residency and valuation.
@@ -20,4 +20,4 @@ I applied the measure's rate schedule to each of the 244 billionaires Forbes lis
 
 The analysis is descriptive: it applies the statute to Forbes's estimates and does not model behavior or explain the vote. All of it was done in R with data from Forbes's public lists.
 
-The [slides](slides/) are from my class presentation (arrow keys or click to advance, F for full screen). The paper will be posted here once the course ends.
+The [slides](slides.html) are from my class presentation. The paper will be posted here once the course ends.
