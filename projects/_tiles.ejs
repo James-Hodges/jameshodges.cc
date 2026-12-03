@@ -31,7 +31,8 @@
           </a>
           <% } %>
         </div>
-        <% } else if (item.note) { %>
+        <% } %>
+        <% if (item.note) { %>
         <div class="project-tile-note"><%= item.note %></div>
         <% } %>
       </div>

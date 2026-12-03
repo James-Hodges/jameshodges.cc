@@ -2,7 +2,8 @@
 # status: active | archived | in-development
 # links: buttons shown on the tile (icon = a Bootstrap Icons name)
 # In-development tools show a note instead of links; when one launches,
-# set status: active, add its links, and drop the note.
+# set status: active, add its links, and drop the note. A note under links
+# (e.g. "Paper coming soon") also shows.
 
 - title: IPEDS Explorer
   path: ipeds-explorer/index.html
@@ -14,6 +15,20 @@
   categories: [R, Shiny, Higher education]
   status: in-development
   note: Public release coming soon.
+
+- title: Prop 40 Postmortem
+  path: prop-40/index.html
+  image: prop-40/thumbnail.png
+  image-alt: Stacked bar of Proposition 40's $102.5 billion liability, four people paying 42%
+  description: >-
+    Who California's one-time billionaire tax would have taxed, how much it
+    could have raised, and how fragile that revenue was to residency and
+    valuation. Final project for Economic Inequality at Reed.
+  categories: [R, Public finance, Inequality]
+  status: active
+  links:
+    - {text: Slides, icon: easel, href: "prop-40/slides.html"}
+  note: Paper coming after the course ends.
 
 - title: sdidlab
   path: sdidlab/index.html
